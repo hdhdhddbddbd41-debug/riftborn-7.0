@@ -1,0 +1,48 @@
+starting-shards: 2
+max-shards: 5
+# Shards needed for the ultimate
+ultimate-shards: 5
+
+# Deliberately high-impact KitPvP tuning for all normal Rift abilities.
+ability-power: 1.0
+
+tier-two:
+  power: 1.12       # modest Tier II bonus; no one-combo scaling
+  cooldown: 1.20    # Tier II trades power for longer cooldowns
+
+# Minutes before the same killer can steal from the same victim again
+same-victim-minutes: 30
+
+instability:
+  decay-per-second: 2.0
+  overcharge-at: 70
+  overcharge-power: 1.15
+  backfire-chance: 0.12
+
+tear:
+  enabled: true
+  every-minutes: 45
+  radius: 500          # blocks from world spawn
+  capture-seconds: 30
+  lasts-seconds: 300
+
+# Critical melee multiplier applied to airborne critical hits while holding the Rift focus.
+ultimate-critical-multiplier: 1.15
+
+# Each Mythic ability has its own cooldown; both are usable immediately after unlock.
+mythic-cooldown-seconds: 24
+
+# PvP balance profile (damage values are health points; 2 = one full heart).
+weapon: 
+  skill-cooldown-seconds: 12
+  finisher-cooldown-seconds: 30
+  player-hit-cap: 7.0
+  player-finisher-cap: 9.0
+  # Mob damage keeps the weapon fantasy; only player-vs-player hits are capped.
+  max-aoe-targets: 4
+
+# Shared ability damage caps apply to players only; mobs retain intended PvE damage.
+pvp:
+  ability-hit-cap: 7.0
+  ultimate-hit-cap: 9.0
+  max-ability-targets: 4
